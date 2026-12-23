@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>설치와 처음 열기 · DockPocket</title>
+<meta name="description" content="DockPocket은 아직 Apple 공증을 받지 않아 처음 열 때 macOS가 막습니다. 한 번만 허용하면 됩니다.">
+<link rel="canonical" href="https://dockpocket.devtools.co.kr/ko/install.html">
+<link rel="alternate" hreflang="ko" href="https://dockpocket.devtools.co.kr/ko/install.html">
+<link rel="alternate" hreflang="en" href="https://dockpocket.devtools.co.kr/install.html">
+<meta property="og:title" content="설치와 처음 열기 · DockPocket">
+<meta property="og:description" content="DockPocket은 아직 Apple 공증을 받지 않아 처음 열 때 macOS가 막습니다. 한 번만 허용하면 됩니다.">
+<meta property="og:image" content="https://dockpocket.devtools.co.kr/popup.ko.png">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="../icon.png" width="32" height="32" alt="">DockPocket</a>
+<nav><a href="index.html">소개</a><a href="install.html" aria-current=page>설치</a><a href="terms.html">이용 약관</a><a href="privacy.html">개인정보</a><a class="lang" lang="en" hreflang="en" href="../install.html">English</a></nav></header>
+<main class="install">
+<h1>설치와 처음 열기</h1>
+<p class="lead">DockPocket은 아직 Apple 공증을 받지 않아 처음 열 때 macOS가 막습니다. 한 번만 허용하면 됩니다.</p>
+<div class="actions"><span class="button" aria-disabled="true">DockPocket 내려받기 (준비 중)</span></div>
+<p>압축을 풀고 <b>DockPocket</b>을 <b>응용 프로그램</b> 폴더로 옮긴 다음 아래 순서로 엽니다.</p>
+<h2>macOS 15 이상</h2>
+<ol><li>DockPocket을 엽니다. 경고가 뜨면 <b>완료</b>를 누릅니다. <b>휴지통으로 이동</b>은 누르지 않습니다.</li>
+<li><b>시스템 설정 &gt; 개인정보 보호 및 보안</b>을 열고 <b>보안</b>까지 내립니다.</li>
+<li>DockPocket 안내 옆의 <b>그래도 열기</b>를 누릅니다. 이 버튼은 1번 뒤 약 1시간 동안만 보입니다.</li>
+<li>암호를 입력하고 <b>그래도 열기</b>를 한 번 더 누릅니다.</li></ol>
+<h2>macOS 13, 14</h2>
+<ol><li>응용 프로그램에서 DockPocket을 Control-클릭하고 <b>열기</b>를 고릅니다.</li><li>경고창에서 <b>열기</b>를 누릅니다.</li></ol>
+<h2>선택: 손쉬운 사용 허용</h2>
+<p>마우스를 올리면 열기와 Dock 고정에만 필요합니다. DockPocket 설정에서 기능을 켜고 <b>허용하기…</b>를 누른 뒤, 시스템 설정 &gt; 개인정보 보호 및 보안 &gt; <b>손쉬운 사용</b>(macOS 27: <b>기기 제어 및 데이터 접근</b>)에서 DockPocket을 켭니다.</p>
+<h2>문제가 생기면</h2>
+<div class="scroll"><table>
+<tr><th>증상</th><th>해결</th></tr>
+<tr><td>“손상되었기 때문에 열 수 없습니다”</td><td>이 사이트에서 다시 받아 보세요. 그래도 안 되면 터미널에서 <code>xattr -dr com.apple.quarantine /Applications/DockPocket.app</code>을 실행합니다. 이 사이트에서 받은 파일에만 쓰세요.</td></tr>
+<tr><td><b>그래도 열기</b> 버튼이 없음</td><td>앱을 한 번 더 열고 1시간 안에 시스템 설정을 봅니다.</td></tr>
+<tr><td>허용했는데 계속 허용하라고 나옴</td><td>목록에서 DockPocket을 <b>−</b>로 뺀 뒤 <b>허용하기…</b>를 다시 누릅니다.</td></tr>
+<tr><td>예전 Dock으로 돌아가고 싶음</td><td>DockPocket 설정 &gt; 백업과 복원을 엽니다.</td></tr>
+</table></div>
+<p>해결되지 않으면 <a href="mailto:contact@devtools.co.kr">contact@devtools.co.kr</a>로 macOS 버전과 증상을 보내 주세요.</p>
+</main>
+<footer><p>© 2026 jin · <a href="terms.html">이용 약관</a> · <a href="privacy.html">개인정보</a> · <a href="mailto:contact@devtools.co.kr">문의</a></p>
+<p>DockPocket은 Apple Inc.와 관련이 없습니다. macOS, Dock, Finder는 Apple Inc.의 상표입니다.</p></footer>
+</body>
+</html>
