@@ -2,7 +2,7 @@
 <h1 align="center">DockPocket</h1>
 <p align="center">Group the apps in your macOS Dock behind tidy icons.<br>Free for 30 days, then $9.99 once. No subscription.<br><a href="README.ko.md">한국어</a> · <a href="https://dockpocket.devtools.co.kr/">Website</a></p>
 
-<p align="center"><a href="docs/promo.mp4"><img src="docs/promo.jpg" width="720" alt="DockPocket showing the apps in a group above the Dock"><br>▶ Watch the 30-second video</a></p>
+<p align="center"><a href="https://dockpocket.devtools.co.kr/promo.mp4"><img src="docs/promo.jpg" width="720" alt="DockPocket showing the apps in a group above the Dock"><br>▶ Watch the 30-second video</a></p>
 
 DockPocket keeps the Dock you already have. It adds group icons to it; click one and the apps inside open in a popup.
 

@@ -2,7 +2,7 @@
 <h1 align="center">DockPocket</h1>
 <p align="center">macOS Dock의 앱을 그룹 아이콘 하나로 깔끔하게 묶습니다.<br>30일 무료로 써 보고, $9.99 한 번 결제로 계속 쓰세요. 구독이 아닙니다.<br><a href="README.md">English</a> · <a href="https://dockpocket.devtools.co.kr/ko/">웹사이트</a></p>
 
-<p align="center"><a href="docs/promo.ko.mp4"><img src="docs/promo.ko.jpg" width="720" alt="Dock 위에 그룹 안의 앱을 펼친 DockPocket"><br>▶ 30초 소개 영상 보기</a></p>
+<p align="center"><a href="https://dockpocket.devtools.co.kr/promo.ko.mp4"><img src="docs/promo.ko.jpg" width="720" alt="Dock 위에 그룹 안의 앱을 펼친 DockPocket"><br>▶ 30초 소개 영상 보기</a></p>
 
 지금 쓰는 Dock을 그대로 두고 그룹 아이콘만 더합니다. 그룹 아이콘을 누르면 안에 있는 앱이 팝업으로 펼쳐집니다.
 
