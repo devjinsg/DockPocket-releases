@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · DockPocket</title>
+<meta name="description" content="Answers to the things people most often get stuck on.">
+<link rel="canonical" href="https://dockpocket.devtools.co.kr/help.html">
+<link rel="alternate" hreflang="ko" href="https://dockpocket.devtools.co.kr/ko/help.html">
+<link rel="alternate" hreflang="en" href="https://dockpocket.devtools.co.kr/help.html">
+<meta property="og:title" content="Help · DockPocket">
+<meta property="og:description" content="Answers to the things people most often get stuck on.">
+<meta property="og:image" content="https://dockpocket.devtools.co.kr/popup.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="icon.png" width="32" height="32" alt="">DockPocket</a>
+<nav><a href="index.html">Overview</a><a href="install.html">Install</a><a href="help.html" aria-current=page>Help</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a class="lang" lang="ko" hreflang="ko" href="ko/help.html">한국어</a></nav></header>
+<main class="help">
+<h1>Help</h1>
+<p class="lead">Answers to the things people most often get stuck on.</p>
+<h2>Getting started</h2>
+<ol><li>Open DockPocket from its menu bar icon or your Applications folder, create a group, and add apps.</li>
+<li>Click <b>Apply to Dock</b>. The Dock blinks for a moment and your group icons appear.</li>
+<li>Click a group icon and choose an app. With the popup open, just start typing to search.</li></ol>
+<p>If macOS blocks DockPocket the first time, see <a href="install.html">how to open it</a>.</p>
+<h2>Dock and groups</h2>
+<details><summary>My group icons disappeared from the Dock.</summary><p>When you quit DockPocket, group icons are removed and hidden apps come back. Open DockPocket again and everything returns to its place. Turn on <b>Open at login</b> in Settings &gt; General to have it start with your Mac. Icons are also removed when the trial ends or your key is no longer registered.</p></details>
+<details><summary>An app I hid still shows in the Dock.</summary><p>macOS always shows running apps in the Dock. It disappears when you quit the app.</p></details>
+<details><summary>I want the Dock I had before DockPocket.</summary><p>In Settings &gt; Backup &amp; Restore, choose a backup to go back to, or click <b>Restore Dock from Before DockPocket…</b></p></details>
+<details><summary>Hover doesn’t open groups, or the Dock doesn’t stay on one display.</summary><p>Both need Accessibility access (called Device Control and Data Access in macOS 27). If you’re still asked after allowing it, remove DockPocket from the list in System Settings with <b>−</b>, then click <b>Allow…</b> again in DockPocket’s settings.</p></details>
+<h2>License</h2>
+<details><summary>I lost my key.</summary><p>In DockPocket’s License window, click <b>Purchases &amp; Keys…</b> and sign in with the email you used to buy it.</p></details>
+<details><summary>I got a new Mac.</summary><p>Click <b>Remove from This Mac</b> in the License window on the old Mac, then register the same key on the new one. If your key is already filled in after moving your data, you still need to click <b>Register</b>.</p></details>
+<details><summary>It says my key is used on too many Macs.</summary><p>One key works on up to 3 Macs. A Mac still counts if you only deleted the app. If you can’t use that Mac anymore, remove it in <b>Purchases &amp; Keys…</b></p></details>
+<details><summary>I’d like a refund.</summary><p>We refund you in full within 14 days of purchase, no questions asked. Write to the address below from the email you used to buy DockPocket. See the <a href="terms.html">Terms of Use</a> for details.</p></details>
+<h2>Updating and removing</h2>
+<details><summary>How do I check for a new version?</summary><p>Click <b>Check for Updates…</b> in Settings &gt; About. If updating fails, download the new version from this website and replace DockPocket in your Applications folder. Your groups and settings are kept.</p></details>
+<details><summary>How do I remove DockPocket?</summary><p>Go to Settings &gt; Backup &amp; Restore &gt; <b>Uninstall DockPocket…</b>. It puts your Dock back and moves the app to the Trash. If you won’t use it on this Mac again, also choose to delete your settings and remove the license.</p></details>
+<h2 id="contact">Contact</h2>
+<p>Still stuck? Write to <a id="mail" href="mailto:contact@devtools.co.kr?subject=DockPocket">contact@devtools.co.kr</a>. Tell us your DockPocket version (Settings &gt; About), your macOS version, and what happens. Please don’t include your license key or card number.</p>
+<script>
+// 앱에서 열면 #버전,macOS 가 붙는다. # 뒤는 서버로 가지 않으며, 메일 본문을 채우는 데만 쓴다
+const m = location.hash.match(/^#([\d.]+),([\d.]+)$/);
+if (m) document.getElementById("mail").href += "&body=" + encodeURIComponent(`\n\n—\nDockPocket ${m[1]} · macOS ${m[2]}`);
+</script>
+</main>
+<footer><p>© 2026 jin · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:contact@devtools.co.kr">Contact</a></p>
+<p>DockPocket is not affiliated with Apple Inc. macOS, Dock, and Finder are trademarks of Apple Inc.</p></footer>
+</body>
+</html>
