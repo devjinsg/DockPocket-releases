@@ -8,7 +8,7 @@ DockPocket keeps the Dock you already have. It adds group icons to it; click one
 
 ## Features
 - **Groups in the real Dock.** Apps you put in a group can be hidden from the Dock and come back when you remove them.
-- **Fast popup.** Click, press a global shortcut, or (optionally) just hover. Type to search, use the arrow keys, or press 1–9.
+- **Fast popup.** Click, press a global shortcut, or (optionally) just hover. When opened by click or shortcut, type to search, use the arrow keys, or press 1–9.
 - **More than apps.** Add files, folders, and web links, or let a **smart group** fill itself (recent, running, by category, by name).
 - **Your look.** 16 built-in icons, your own image, or an automatic 2×2 of the apps. Set columns and icon size per group.
 - **Keep the Dock on one display** when you use several.
