@@ -45,5 +45,5 @@ macOS 13 이상(Apple Silicon, Intel)이 필요합니다.
 [contact@devtools.co.kr](mailto:contact@devtools.co.kr)로 보내 주세요. 번역은 AI로 했고 원어민 검토를 받지 않았습니다. 어색한 문구도 알려 주시면 고치겠습니다.
 
 ## 라이선스
-© 2026 jin. DockPocket은 유료 소프트웨어입니다. [이용 약관](https://dockpocket.devtools.co.kr/ko/terms.html)을 봐 주세요. 1.0.0과 1.0.1은 GPL-3.0으로 공개했습니다. 업데이트에 [Sparkle](https://sparkle-project.org)을 씁니다([라이선스](THIRD_PARTY_LICENSES.txt)).
+© 2026 JINSG. DockPocket은 유료 소프트웨어입니다. [이용 약관](https://dockpocket.devtools.co.kr/ko/terms.html)을 봐 주세요. 1.0.0과 1.0.1은 GPL-3.0으로 공개했습니다. 업데이트에 [Sparkle](https://sparkle-project.org)을 씁니다([라이선스](THIRD_PARTY_LICENSES.txt)).
 Dock, Finder, macOS는 Apple Inc.의 상표이며 DockPocket은 Apple과 관련이 없습니다.

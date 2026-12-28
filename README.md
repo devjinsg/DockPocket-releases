@@ -45,5 +45,5 @@ Everything works by clicking, with no special permission. Only *open on hover* a
 Write to [contact@devtools.co.kr](mailto:contact@devtools.co.kr). Translations were made with AI and have not been checked by native speakers, so corrections are welcome too.
 
 ## License
-© 2026 jin. DockPocket is commercial software; see the [Terms of Use](https://dockpocket.devtools.co.kr/terms.html). Versions 1.0.0 and 1.0.1 were released under GPL-3.0. DockPocket uses [Sparkle](https://sparkle-project.org) for updates ([license](THIRD_PARTY_LICENSES.txt)).
+© 2026 JINSG. DockPocket is commercial software; see the [Terms of Use](https://dockpocket.devtools.co.kr/terms.html). Versions 1.0.0 and 1.0.1 were released under GPL-3.0. DockPocket uses [Sparkle](https://sparkle-project.org) for updates ([license](THIRD_PARTY_LICENSES.txt)).
 Dock, Finder, and macOS are trademarks of Apple Inc. DockPocket is not affiliated with Apple.
