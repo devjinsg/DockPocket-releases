@@ -30,7 +30,7 @@ Everything works by clicking, with no special permission. Only *open on hover* a
 ## Trial and price
 - Every feature is free for 30 days. No card is needed and you are never charged automatically.
 - When the trial ends, group icons are removed and hidden apps go back in the Dock. Your groups and settings are kept.
-- **$9.99 once** to keep using it, with all future updates. One key works on up to 3 of your Macs. Tax may be added depending on your country.
+- **$9.99 once** to keep using it, with all future updates. One key works on up to 3 of your Macs. In most countries, tax is included in the price. In the United States, Canada, and India, it may be added at checkout.
 - Full refund within 14 days of purchase, no questions asked.
 - Payments are handled by [Polar](https://polar.sh). DockPocket can't be purchased from Cuba, Iran, North Korea, Russia, or Syria.
 
