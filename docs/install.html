@@ -20,16 +20,17 @@
 <main class="install">
 <h1>Install and open DockPocket</h1>
 <p class="lead">DockPocket isn’t notarized by Apple yet, so macOS blocks it the first time you open it. You only need to allow it once.</p>
+<p>The warning doesn’t mean malware was found. It means Apple hasn’t checked this app yet.</p>
 <div class="actions"><span class="button" aria-disabled="true">Download DockPocket (Coming soon)</span></div>
 <h2>Install</h2>
 <ol><li>Open the <b>DockPocket.dmg</b> file you downloaded.</li>
 <li>In the window, drag <b>DockPocket</b> to the <b>Applications</b> folder.</li>
 <li>Close the window and open DockPocket from your <b>Applications</b> folder. The first time, allow it once as shown below.</li></ol>
 <h2>macOS 15 or later</h2>
-<ol><li>Open DockPocket. When the warning appears, click <b>Done</b>. Don’t click <b>Move to Trash</b>.</li>
+<ol><li>Open DockPocket. macOS says it could not verify the app is free of malware. Click <b>Done</b>. The blue button is <b>Move to Trash</b>, so don’t click that one.</li>
 <li>Open <b>System Settings &gt; Privacy &amp; Security</b> and scroll down to <b>Security</b>.</li>
 <li>Next to the message about DockPocket, click <b>Open Anyway</b>. The button is there for about an hour after step 1.</li>
-<li>Enter your password, then click <b>Open Anyway</b> again.</li></ol>
+<li>A similar warning appears once more. Click <b>Open Anyway</b>, then enter your Mac password.</li></ol>
 <h2>macOS 13 and 14</h2>
 <ol><li>In Applications, Control-click DockPocket and choose <b>Open</b>.</li><li>Click <b>Open</b> in the warning.</li></ol>
 <h2>Optional: Accessibility access</h2>
@@ -37,7 +38,9 @@
 <h2>If something goes wrong</h2>
 <div class="scroll"><table>
 <tr><th>What you see</th><th>What to do</th></tr>
-<tr><td>“DockPocket is damaged and can’t be opened”</td><td>Download it again from this site. If it still happens, run <code>xattr -dr com.apple.quarantine /Applications/DockPocket.app</code> in Terminal. Only do this with a file from this site.</td></tr>
+<tr><td>“DockPocket is damaged and can’t be opened”</td><td>The file may be corrupted. Delete it and download it again from this site. If it still happens, don’t open it. Email us instead.</td></tr>
+<tr><td>You clicked <b>Move to Trash</b></td><td>Open DockPocket.dmg again, drag the app over, and start from step 1.</td></tr>
+<tr><td>No password window after you click <b>Open Anyway</b></td><td>If you’re connected remotely, do this at the Mac itself. Make sure you’re logged in as an administrator. Restart your Mac, drag the app from the DMG again, and start from step 1. On a Mac managed by a company or school, you may not be able to open it.</td></tr>
 <tr><td>No <b>Open Anyway</b> button</td><td>Open the app once more, then look in System Settings within an hour.</td></tr>
 <tr><td>Access is on, but DockPocket still asks for it</td><td>Remove DockPocket from the list with <b>−</b>, then click <b>Allow…</b> again.</td></tr>
 <tr><td>You want your old Dock back</td><td>Open DockPocket’s Settings &gt; Backup &amp; Restore.</td></tr>

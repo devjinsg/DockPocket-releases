@@ -20,16 +20,17 @@
 <main class="install">
 <h1>설치와 처음 열기</h1>
 <p class="lead">DockPocket은 아직 Apple 공증을 받지 않아 처음 열 때 macOS가 막습니다. 한 번만 허용하면 됩니다.</p>
+<p>이 경고는 악성 코드를 찾았다는 뜻이 아니라, Apple이 아직 검사하지 않은 앱이라는 뜻입니다.</p>
 <div class="actions"><span class="button" aria-disabled="true">DockPocket 내려받기 (준비 중)</span></div>
 <h2>설치</h2>
 <ol><li>받은 <b>DockPocket.dmg</b>를 엽니다.</li>
 <li>창에서 <b>DockPocket</b>을 <b>Applications</b>(응용 프로그램) 폴더로 끌어다 놓습니다.</li>
 <li>창을 닫고 <b>응용 프로그램</b> 폴더에서 DockPocket을 엽니다. 처음에는 아래처럼 한 번 허용합니다.</li></ol>
 <h2>macOS 15 이상</h2>
-<ol><li>DockPocket을 엽니다. 경고가 뜨면 <b>완료</b>를 누릅니다. <b>휴지통으로 이동</b>은 누르지 않습니다.</li>
+<ol><li>DockPocket을 엽니다. 악성 코드가 없음을 확인할 수 없다는 창이 뜨면 <b>완료</b>를 누릅니다. 파란 버튼은 <b>휴지통으로 이동</b>이니 누르지 않습니다.</li>
 <li><b>시스템 설정 &gt; 개인정보 보호 및 보안</b>을 열고 <b>보안</b>까지 내립니다.</li>
 <li>DockPocket 안내 옆의 <b>그래도 열기</b>를 누릅니다. 이 버튼은 1번 뒤 약 1시간 동안만 보입니다.</li>
-<li>암호를 입력하고 <b>그래도 열기</b>를 한 번 더 누릅니다.</li></ol>
+<li>비슷한 경고가 한 번 더 나옵니다. <b>그래도 열기</b>를 누르고 Mac 암호를 입력합니다.</li></ol>
 <h2>macOS 13, 14</h2>
 <ol><li>응용 프로그램에서 DockPocket을 Control-클릭하고 <b>열기</b>를 고릅니다.</li><li>경고창에서 <b>열기</b>를 누릅니다.</li></ol>
 <h2>선택: 손쉬운 사용 허용</h2>
@@ -37,7 +38,9 @@
 <h2>문제가 생기면</h2>
 <div class="scroll"><table>
 <tr><th>증상</th><th>해결</th></tr>
-<tr><td>“손상되었기 때문에 열 수 없습니다”</td><td>이 사이트에서 다시 받아 보세요. 그래도 안 되면 터미널에서 <code>xattr -dr com.apple.quarantine /Applications/DockPocket.app</code>을 실행합니다. 이 사이트에서 받은 파일에만 쓰세요.</td></tr>
+<tr><td>“손상되었기 때문에 열 수 없습니다”</td><td>파일이 깨졌을 수 있습니다. 지우고 이 사이트에서 다시 받으세요. 그래도 같으면 열지 말고 메일로 알려 주세요.</td></tr>
+<tr><td><b>휴지통으로 이동</b>을 눌렀음</td><td>DockPocket.dmg를 다시 열어 앱을 끌어다 놓고 1번부터 합니다.</td></tr>
+<tr><td><b>그래도 열기</b>를 눌러도 암호 창이 나오지 않음</td><td>원격으로 접속했다면 Mac 앞에서 하세요. 관리자 계정으로 로그인했는지 확인하세요. Mac을 재시동하고 DMG에서 앱을 다시 끌어다 놓은 뒤 1번부터 합니다. 회사나 학교가 관리하는 Mac에서는 열지 못할 수 있습니다.</td></tr>
 <tr><td><b>그래도 열기</b> 버튼이 없음</td><td>앱을 한 번 더 열고 1시간 안에 시스템 설정을 봅니다.</td></tr>
 <tr><td>허용했는데 계속 허용하라고 나옴</td><td>목록에서 DockPocket을 <b>−</b>로 뺀 뒤 <b>허용하기…</b>를 다시 누릅니다.</td></tr>
 <tr><td>예전 Dock으로 돌아가고 싶음</td><td>DockPocket 설정 &gt; 백업과 복원을 엽니다.</td></tr>
