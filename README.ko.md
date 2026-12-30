@@ -21,8 +21,8 @@
 ## 설치
 macOS 13 이상(Apple Silicon, Intel)이 필요합니다.
 
-1. [웹사이트](https://dockpocket.devtools.co.kr/ko/)에서 DockPocket을 내려받아 압축을 풉니다.
-2. **DockPocket**을 응용 프로그램 폴더로 옮기고 엽니다.
+1. [웹사이트](https://dockpocket.devtools.co.kr/ko/)에서 DockPocket을 내려받아 엽니다.
+2. **DockPocket**을 Applications(응용 프로그램) 폴더로 끌어다 놓고, 그 폴더에서 엽니다.
 3. 아직 Apple 공증을 받지 않은 앱이라 처음에는 macOS가 막습니다. [여는 방법](https://dockpocket.devtools.co.kr/ko/install.html)을 봐 주세요.
 
 모든 기능은 권한 없이 클릭만으로 동작합니다. *마우스를 올리면 열기*와 *Dock 고정*을 쓸 때만 손쉬운 사용(macOS 27에서는 "기기 제어 및 데이터 접근") 허용이 필요합니다.

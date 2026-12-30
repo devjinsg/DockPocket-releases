@@ -21,8 +21,8 @@ DockPocket keeps the Dock you already have. It adds group icons to it; click one
 ## Install
 Requires macOS 13 or later (Apple silicon or Intel).
 
-1. Download DockPocket from the [website](https://dockpocket.devtools.co.kr/) and unzip it.
-2. Move **DockPocket** to your Applications folder and open it.
+1. Download DockPocket from the [website](https://dockpocket.devtools.co.kr/) and open the file.
+2. Drag **DockPocket** to the Applications folder, then open it from there.
 3. macOS blocks it the first time, because the app is not notarized by Apple yet. See [how to open it](https://dockpocket.devtools.co.kr/install.html).
 
 Everything works by clicking, with no special permission. Only *open on hover* and *keep the Dock on one display* need Accessibility access (called "Device Control and Data Access" in macOS 27).
